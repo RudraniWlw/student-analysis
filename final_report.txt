@@ -1,0 +1,13 @@
+Task 1: Student Data Analysis Report
+
+I) Setting the environment-
+This project was done on vscode using python and jupyter extension. Installation of numpy, pandas, ipykernels and seaborn was followed .
+The final project was then put on Git
+
+II)This has 2 folders 
+1. Dataset - Consists the data we are working on
+2. venv - Showcases 3 files :
+ (i)Preprocessing - includes codes related to finding basic analysis and searching for duplicate and null values; 
+ (ii)Visualisation - includes codes with graphs for visual understanding
+ (iii)Final_report - the current file.
+
